@@ -1,0 +1,16 @@
+{
+  "schema": "qp8-public-routing-observation-v1",
+  "observed_on": "2026-11-27",
+  "rechecked_on": "2026-11-28",
+  "repository": "Uniswap/uniroute-public",
+  "commit": "68f8d6dc7264e4017d75287f81b99c550d9f46e0",
+  "file": "src/lib/poolCaching/util/hooksAddressesAllowlist.ts",
+  "file_git_blob_sha": "462120301644fafb7e198c0d01214783cfde0be8",
+  "source_url": "https://github.com/Uniswap/uniroute-public/blob/68f8d6dc7264e4017d75287f81b99c550d9f46e0/src/lib/poolCaching/util/hooksAddressesAllowlist.ts",
+  "chain_id": 8453,
+  "hook": "0xd6155ce86ff3a33f52493e08cf77d7bbdf21fffc",
+  "exported_symbol": "GENESIS_HOOK_V5_ON_BASE",
+  "address_literal_present": true,
+  "symbol_in_base_allowlist": true,
+  "scope": "Pinned public configuration only; does not verify every deployed app/API environment, route selection, audit or endorsement. Commit date is not established as the first inclusion date."
+}

@@ -1,5 +1,17 @@
 # Documentation changes
 
+## 2026-11-28
+
+- Update the documented native LP reference to NFT 3242179 at the pinned
+  24 November snapshot; preserve the 1 November status and registry history.
+- Publish normalized seven-operation/four-NFT lifecycle, separately dated
+  daily activity and LP income/strategy accounting with source provenance.
+- Record exact QP8 inclusion in the pinned official UniRoute Base allowlist;
+  distinguish public configuration from production rollout and route selection.
+- Add an integrator evidence map and bounded historical operator-fee A/B summary.
+- Preserve all deployed sources, compiler inputs, artifacts, scripts and CI.
+  Refresh only documentation/evidence entries in the release manifest.
+
 ## 2026-11-01
 
 - Record canonical Safe economics activation and the subsequent positive

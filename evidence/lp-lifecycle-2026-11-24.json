@@ -1,0 +1,103 @@
+{
+  "schema": "qp8-public-lp-lifecycle-v1",
+  "source": "normalized subset of project-collected receipt/getter evidence; not independently audited",
+  "source_archive_sha256": "36c21ac49cfe512201c36cee28b6beba548df7033c8b6a9432383fe1c948b7ea",
+  "source_evidence_sha256": "a96089b6b05059ee07c6825561fa1149e4501a7f02c6345a3341936da8c94ea9",
+  "chain_id": 8453,
+  "hook": "0xd6155ce86ff3a33f52493e08cf77d7bbdf21fffc",
+  "pool_id": "0xa409963d0e77a8f60d8d83caa7d3cd5b831d6e318ec3880b34ec3fff5a109cfe",
+  "snapshot_block": 61741811,
+  "snapshot_block_hash": "0xa6ff6e498afb2e89a95d963f2a969d75cd471d86feb858b9332d095801ec7606",
+  "snapshot_utc": "2026-11-24T16:45:37+00:00",
+  "positions": [
+    {
+      "token_id": 3162691,
+      "tick_lower": -199200,
+      "tick_upper_exclusive": -197800,
+      "liquidity_at_snapshot": "0",
+      "operations": [
+        {
+          "operation": "mint",
+          "block": 52989061,
+          "block_hash": "0x6029598950b6148a19affadf6f1262bb5743289578b54f5292bc34b8fcf27b3d",
+          "transaction_hash": "0x75af5362b391205f49a789c91a6799d8baa9b6c8b465c031b629b3e6f8b76b26",
+          "log_index": 1154,
+          "liquidity_delta": "271528658034887"
+        },
+        {
+          "operation": "full_exit",
+          "block": 53286650,
+          "block_hash": "0x4779201bc1e3cd0acbdcf38177aa7b6e9814d1032eb496599190164720074ef3",
+          "transaction_hash": "0x8a66428085b11f791b4894880559885641380805bb45af0cc62149fb11e715e8",
+          "log_index": 379,
+          "liquidity_delta": "-271528658034887"
+        }
+      ]
+    },
+    {
+      "token_id": 3182122,
+      "tick_lower": -199900,
+      "tick_upper_exclusive": -198500,
+      "liquidity_at_snapshot": "0",
+      "operations": [
+        {
+          "operation": "mint",
+          "block": 53300954,
+          "block_hash": "0x1ceaba57a3ccd9f821f873233ba5dca0a3fc5d49123c9c0b404124c2c35eca8f",
+          "transaction_hash": "0xd5319a8cb5c88bbca49eee12136dd1c66758c8a27af8159e1411c1f9afeccbc8",
+          "log_index": 271,
+          "liquidity_delta": "268318444327370"
+        },
+        {
+          "operation": "full_exit",
+          "block": 56921934,
+          "block_hash": "0x95d1988d01ad3a064505ea87d15350498b1d4bc6a7598278958a86ba7f0faeb1",
+          "transaction_hash": "0x07017d7bb5e8423cd53524fdb2d9a5a3bf90bef8800640c2f8ef08e2b23332f4",
+          "log_index": 67,
+          "liquidity_delta": "-268318444327370"
+        }
+      ]
+    },
+    {
+      "token_id": 3219424,
+      "tick_lower": -201300,
+      "tick_upper_exclusive": -199900,
+      "liquidity_at_snapshot": "0",
+      "operations": [
+        {
+          "operation": "mint",
+          "block": 56964081,
+          "block_hash": "0x5ab2fbdc9be8b6b74d21a2d4feace47441aa95e2642211fb0a17331f527ba603",
+          "transaction_hash": "0x9df5e1b14461334f772f02057a95fe696ba36ed26eeefa77fda723000e379f1f",
+          "log_index": 61,
+          "liquidity_delta": "248930125403198"
+        },
+        {
+          "operation": "full_exit",
+          "block": 59935841,
+          "block_hash": "0x4d1bf0a9949e3bfc01d80d441c1ea4f83cd644524075bf8097f7c6babbbeca00",
+          "transaction_hash": "0xbbea78f337dbb104b60ed9a9be3473a4ee4cb29eeec44f57f8eb4611b6544dce",
+          "log_index": 57,
+          "liquidity_delta": "-248930125403198"
+        }
+      ]
+    },
+    {
+      "token_id": 3242179,
+      "tick_lower": -202400,
+      "tick_upper_exclusive": -201000,
+      "liquidity_at_snapshot": "230227867343871",
+      "operations": [
+        {
+          "operation": "mint",
+          "block": 59951657,
+          "block_hash": "0x5037e8edd133d7f9093b62bba4d9ef20223090c253c5d19a87a953c901b66d10",
+          "transaction_hash": "0x75aad5ec7d7488d7f9430549bca0b949bcdf3ba68806c1a14628fee121847416",
+          "log_index": 105,
+          "liquidity_delta": "230227867343871"
+        }
+      ]
+    }
+  ],
+  "scope": "Four tracked native NFTs; seven ModifyLiquidity operations through the pinned snapshot. No live-state assertion after that block."
+}

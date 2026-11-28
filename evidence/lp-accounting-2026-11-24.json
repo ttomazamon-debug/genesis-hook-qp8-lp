@@ -1,0 +1,99 @@
+{
+  "scope": "Four-NFT LP strategy since first QP8 mint; not project profit or a vanilla-pool counterfactual",
+  "snapshot_block": 61741811,
+  "snapshot_utc": "2026-11-24T16:45:37+00:00",
+  "entry_block": 52989061,
+  "management_transactions": 32,
+  "claims": 0,
+  "price_twap_usdc_per_weth": "1666.7513618310307223490390055935159674613931072820951924625578882279014960919290",
+  "entry_price_twap_usdc_per_weth": "2407.4258287372384363801830660256148386491491975076284577353242909566560613251473",
+  "entry_tokens_raw": [
+    176616579890773511,
+    491163526
+  ],
+  "fee_lifecycles": [
+    {
+      "nft": 3162691,
+      "status": "collected_and_reinvested",
+      "native_fees_raw": [
+        1034905058304580,
+        2149934
+      ],
+      "marked_usdc": "3.8748634152949809656989094457410902670532322398219680601329651878650997966277588",
+      "withdrawn_principal_raw": [
+        387638425485809132,
+        1419844
+      ]
+    },
+    {
+      "nft": 3182122,
+      "status": "collected_and_reinvested",
+      "native_fees_raw": [
+        1470898444962903,
+        3042866
+      ],
+      "marked_usdc": "5.4944879862570639669805824738648666386311310571900366948343082331621206062352015",
+      "withdrawn_principal_raw": [
+        397349146941821243,
+        0
+      ]
+    },
+    {
+      "nft": 3219424,
+      "status": "collected_and_reinvested",
+      "native_fees_raw": [
+        1273459276546874,
+        2168942
+      ],
+      "marked_usdc": "4.2914819834208614022663473266127871513627736755403291657082381517335612447792901",
+      "withdrawn_principal_raw": [
+        395365080997266251,
+        0
+      ]
+    },
+    {
+      "nft": 3242179,
+      "status": "uncollected",
+      "native_fees_raw": [
+        1534586203226626,
+        2546845
+      ],
+      "marked_usdc": "5.1046186440750897579122781767757227436080869472363077856165830344503733995232691",
+      "withdrawn_principal_raw": null
+    }
+  ],
+  "native_fees_total_raw": [
+    5313848983040983,
+    9908587
+  ],
+  "native_fees_collected_raw": [
+    3779262779814357,
+    7361742
+  ],
+  "native_fees_total_marked_usdc": "18.765452029047996092858117422994466800655223919788641706292094607211155047165520",
+  "hook_rewards_marked_usdc": "0.04191644255158159513631821709841726640917273692945460948531572083038165552581212",
+  "management_gas_wei": 44701230719412,
+  "management_gas_marked_usdc": "0.07450583717710305617437600689457389286220675859236735017618973314986341267996049",
+  "income_less_management_gas_marked_usdc": "18.732862634422474631820059633198310174202189898125728965601220594891673290011372",
+  "initial_mark_usdc": "916.35484221228210047713165493370101972023145828159379243496171430477515820990779",
+  "hodl_entry_tokens_now_usdc": "785.53945105488578476744473840120829724339142235249053596995516183436976072625175",
+  "strategy_after_management_gas_usdc": "705.98432574950372387018390213847399885753693005764929057454775062656259316579737",
+  "strategy_minus_hodl_after_gas_usdc": "-79.55512530538206089726083626273429838585449229484124539540741120780716756045438",
+  "strategy_minus_hodl_pct": "-10.127451294591126751351887819614603722291631133100366629781597365350177787914966",
+  "market_change_of_hodl_usdc": "-130.81539115739631570968691653249272247684003592910325646500655247040539748365604",
+  "input_evidence_sha256": "a96089b6b05059ee07c6825561fa1149e4501a7f02c6345a3341936da8c94ea9",
+  "schema": "qp8-public-lp-accounting-v1",
+  "source_archive_sha256": "b6a351abd5e4475ba7d777edb85ef7c68a1e8e444fb0613219c793b559fd0947",
+  "chain_id": 8453,
+  "pool_id": "0xa409963d0e77a8f60d8d83caa7d3cd5b831d6e318ec3880b34ec3fff5a109cfe",
+  "independent_audit": false,
+  "keeper_cost_included": false,
+  "usd_values_are_marks_at_one_snapshot_price": true,
+  "limitations": [
+    "Native LP fees include the pool fee policy; no isolated dynamic-fee uplift versus vanilla is measured.",
+    "Collected fees from exited NFTs were reinvested and are not added again to current portfolio value.",
+    "Income less management gas is not total strategy profit.",
+    "Strategy minus HODL does not isolate the hook, management, inventory or adverse-selection contribution.",
+    "Project overhead, keeper, original protocol deployment, audit and future withdrawal/claim costs are outside scope."
+  ]
+}
