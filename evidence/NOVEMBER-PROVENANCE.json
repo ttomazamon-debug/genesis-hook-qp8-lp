@@ -1,0 +1,22 @@
+{
+  "documentation_revision": "2026-11-28",
+  "scope": "Public normalized subsets; raw local result archives remain private and are not fetched by this repository. Hashes identify the reviewed project-run inputs, not an independent audit.",
+  "archives": [
+    {
+      "name": "qp8-lp-lifecycle-resume-results-1795540470433035716.zip",
+      "sha256": "36c21ac49cfe512201c36cee28b6beba548df7033c8b6a9432383fe1c948b7ea"
+    },
+    {
+      "name": "qp8-adoption-daily-metrics-results-1795614313112662465.zip",
+      "sha256": "0540f1dd105c7a02bbfe099ea189e700f342f9a314b099903ec1da689b7eccd0"
+    },
+    {
+      "name": "qp8-lp-net-accounting-review-20261124.zip",
+      "sha256": "b6a351abd5e4475ba7d777edb85ef7c68a1e8e444fb0613219c793b559fd0947"
+    },
+    {
+      "name": "qp8-operator-fee-ab-results-1795793617943977156.zip",
+      "sha256": "b31cea68617d64f70119c9d8dcdd97c83f137e7f1e952d4bf5801dd86060edbe"
+    }
+  ]
+}

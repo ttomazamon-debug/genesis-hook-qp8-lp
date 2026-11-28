@@ -1,0 +1,182 @@
+{
+  "schema": "qp8-public-operator-fee-ab-v1",
+  "source_archive_sha256": "b31cea68617d64f70119c9d8dcdd97c83f137e7f1e952d4bf5801dd86060edbe",
+  "scope": "Historical pinned-state A/B; 24 local swaps; no production changes",
+  "pinned_block": 53916098,
+  "pinned_block_hash": "0x2f639c9bd756ccdda4973c85a40a9b68784af5f6363eea3b2b836b54ffbd3bc2",
+  "base_writes": 0,
+  "keys_read": false,
+  "services_changed": false,
+  "complete_base_net_cost": false,
+  "comparison": [
+    {
+      "direction": "WETH_TO_USDC",
+      "nominal_usdc": 1,
+      "gas_fee50": 450569,
+      "gas_fee0": 401067,
+      "gas_vanilla": 144651,
+      "gas_saved_by_fee0": 49502,
+      "raw_output_gain_fee0_usdc": "0.00005",
+      "raw_edge_fee0_vs_vanilla_usdc": "0",
+      "fee0_extra_gas_vs_vanilla": 256416,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        223663471025,
+        0
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        223674654757,
+        0
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": "WETH_TO_USDC",
+      "nominal_usdc": 10,
+      "gas_fee50": 450761,
+      "gas_fee0": 401163,
+      "gas_vanilla": 144747,
+      "gas_saved_by_fee0": 49598,
+      "raw_output_gain_fee0_usdc": "0.000499",
+      "raw_edge_fee0_vs_vanilla_usdc": "0",
+      "fee0_extra_gas_vs_vanilla": 256416,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        2236634710294,
+        0
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        2236746547621,
+        0
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": "WETH_TO_USDC",
+      "nominal_usdc": 50,
+      "gas_fee50": 449031,
+      "gas_fee0": 400298,
+      "gas_vanilla": 143882,
+      "gas_saved_by_fee0": 48733,
+      "raw_output_gain_fee0_usdc": "0.002479",
+      "raw_edge_fee0_vs_vanilla_usdc": "0",
+      "fee0_extra_gas_vs_vanilla": 256416,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        11183173551471,
+        0
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        11183732738108,
+        0
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": "USDC_TO_WETH",
+      "nominal_usdc": 1,
+      "gas_fee50": 457989,
+      "gas_fee0": 406313,
+      "gas_vanilla": 151506,
+      "gas_saved_by_fee0": 51676,
+      "raw_output_gain_fee0_usdc": "0.000049992122408257245014804112111478973770861100864212102606887161040481919247842392",
+      "raw_edge_fee0_vs_vanilla_usdc": "0E-88",
+      "fee0_extra_gas_vs_vanilla": 254807,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        0,
+        499
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        0,
+        499
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": "USDC_TO_WETH",
+      "nominal_usdc": 10,
+      "gas_fee50": 457989,
+      "gas_fee0": 406313,
+      "gas_vanilla": 151506,
+      "gas_saved_by_fee0": 51676,
+      "raw_output_gain_fee0_usdc": "0.00049921307781240898990893070065495489458290283460987923920402435451619977095014541",
+      "raw_edge_fee0_vs_vanilla_usdc": "0E-88",
+      "fee0_extra_gas_vs_vanilla": 254807,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        0,
+        4999
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        0,
+        4999
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": "USDC_TO_WETH",
+      "nominal_usdc": 50,
+      "gas_fee50": 458013,
+      "gas_fee0": 406337,
+      "gas_vanilla": 151530,
+      "gas_saved_by_fee0": 51676,
+      "raw_output_gain_fee0_usdc": "0.0024794273001826616332553485807174145064189498864157585046827157936530145236032217",
+      "raw_edge_fee0_vs_vanilla_usdc": "0E-88",
+      "fee0_extra_gas_vs_vanilla": 254807,
+      "native_lp_fee_growth_accrual_estimate_fee50": [
+        0,
+        24998
+      ],
+      "native_lp_fee_growth_accrual_estimate_fee0": [
+        0,
+        24999
+      ],
+      "additional_lp_reward_fee50_raw": [
+        0,
+        0
+      ],
+      "additional_lp_reward_fee0_raw": [
+        0,
+        0
+      ]
+    }
+  ],
+  "limitations": [
+    "Historical controlled local fork, not current routing share or APY.",
+    "No EconomicsRealized events in the 24 local swaps; active economics not revalidated by this A/B.",
+    "Native LP accrual is a fee-growth estimate with integer rounding, not a new four-NFT claim measurement.",
+    "L1 data fees and other complete Base transaction charges excluded.",
+    "Production operatorFeePips is not changed by this experiment or documentation."
+  ]
+}

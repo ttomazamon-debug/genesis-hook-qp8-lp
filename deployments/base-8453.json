@@ -90,7 +90,7 @@
     "evidence": "evidence/state-2026-11-01.json",
     "note": "Dated observation; configuration may change. No activation is performed by this repository."
   },
-  "documentation_revision": "2026-11-01",
+  "documentation_revision": "2026-11-28",
   "historical_state_observations": [
     {
       "block": 53111764,
@@ -117,10 +117,32 @@
     "rewards_enabled_event_observed": true
   },
   "tracked_lp_position": {
-    "token_id": 3182122,
-    "tick_lower": -199900,
-    "tick_upper_exclusive": -198500,
+    "token_id": 3242179,
+    "tick_lower": -202400,
+    "tick_upper_exclusive": -201000,
     "width_ticks": 1400,
-    "liquidity_raw": "268318444327370"
-  }
+    "liquidity_raw": "230227867343871",
+    "observed_at_block": 61741811,
+    "observed_at_utc": "2026-11-24T16:45:37+00:00",
+    "evidence": "evidence/lp-lifecycle-2026-11-24.json",
+    "note": "Latest published verified LP snapshot, not a live-state guarantee."
+  },
+  "historical_tracked_lp_positions": [
+    {
+      "documentation_revision": "2026-11-01",
+      "tracked_lp_position": {
+        "token_id": 3182122,
+        "tick_lower": -199900,
+        "tick_upper_exclusive": -198500,
+        "width_ticks": 1400,
+        "liquidity_raw": "268318444327370"
+      }
+    }
+  ],
+  "routing_allowlist_observation": {
+    "evidence": "evidence/routing-allowlist-2026-11-27.json",
+    "public_configuration_contains_hook": true,
+    "production_deployment_confirmed": false
+  },
+  "note": "state_observation retains its original 1 November cutoff; tracked_lp_position and routing evidence have separate dates. Frozen source release unchanged."
 }

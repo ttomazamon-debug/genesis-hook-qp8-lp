@@ -36,18 +36,23 @@ Subsequent observations confirm the bound controller, rewards enabled and a
 economics. These percentages do not replace the native pool LP fee or the
 separate **50-pips (0.005%)** operator fee.
 
-The tracked native LP position is **NFT 3182122**, range **[-199900, -198500)**.
-The earlier NFT 3162691 was fully exited; the recentered range retains its
-1400-tick width. The hook, pool ID and frozen deployed sources are unchanged.
-See [dated deployment state](docs/STATUS.md),
-[post-activation evidence](docs/POST_ACTIVATION_EVIDENCE.md) and the public
-[state snapshot](evidence/state-2026-11-01.json). These are historical
-observations, not a live status endpoint or a security audit.
+The latest published receipt/getter-backed tracked position is **NFT 3242179**,
+range **[-202400, -201000)**, at Base block **61741811** on **24 November 2026**.
+The three earlier tracked NFTs (3162691, 3182122, 3219424) have zero liquidity
+at that snapshot. These are dated observations, not live balances. The hook,
+pool ID and frozen deployed sources are unchanged by range management.
 
-A Uniswap Labs routing review application was successfully submitted on
-26 October 2026. **Submission is not approval, an audit or an endorsement.**
-No independent published security audit is claimed. Historical test counts from
-older releases must not be attributed to this source release.
+The exact QP8 address is included as `GENESIS_HOOK_V5_ON_BASE` in the official
+public UniRoute Base allowlist, pinned in [routing evidence](docs/ROUTING.md).
+This is evidence of public configuration inclusion, not a guarantee of route
+selection, confirmation of every production environment, audit or endorsement.
+The earlier 26 October application remains part of the historical record.
+
+[Pilot results](docs/PILOT_RESULTS.md) publish separately dated usage, daily
+turnover estimates and the four-NFT LP income/strategy accounting. Native LP
+fees, additional rewards and the portfolio result must not be conflated.
+No independent published security audit or superior LP return is claimed.
+Historical tests from older source releases do not qualify this source release.
 
 ## Review and reproduce
 
@@ -72,6 +77,10 @@ metadata. See the [verification matrix](docs/VERIFICATION.md) and
 ## Documentation
 
 - [Dated deployment state](docs/STATUS.md)
+- [Pilot activity, four-NFT lifecycle and LP accounting](docs/PILOT_RESULTS.md)
+- [Routing allowlist status and limits](docs/ROUTING.md)
+- [Integrator guide and tested boundaries](docs/INTEGRATION.md)
+- [Historical 1 November state](docs/STATUS-2026-11-01.md)
 - [Post-activation accounting, routing and test evidence](docs/POST_ACTIVATION_EVIDENCE.md)
 - [Documentation changes](CHANGELOG.md)
 - [Architecture and trust boundaries](docs/ARCHITECTURE.md)

@@ -1,0 +1,609 @@
+{
+  "schema": "qp8-public-pilot-metrics-v1",
+  "source": "Project-run read-only analytics database extraction; daily sums were not freshly re-scanned from RPC for this documentation revision.",
+  "source_archive_sha256": "0540f1dd105c7a02bbfe099ea189e700f342f9a314b099903ec1da689b7eccd0",
+  "generated_at": "2026-11-25T13:45:11.374915+00:00",
+  "data_through_utc": "2026-11-25T13:42:00+00:00",
+  "chain_id": 8453,
+  "pool_id": "0xa409963d0e77a8f60d8d83caa7d3cd5b831d6e318ec3880b34ec3fff5a109cfe",
+  "all_events": {
+    "events": 7236,
+    "unique_transactions": 7230,
+    "usdc_leg_notional": "42289.850057",
+    "economic_swap_flags": 1057,
+    "unique_initiating_addresses": 1186,
+    "routing": {
+      "external_contract": {
+        "events": 3425,
+        "usdc_leg_notional": "31463.060278"
+      },
+      "known_router": {
+        "events": 1563,
+        "usdc_leg_notional": "5484.050581"
+      },
+      "erc4337": {
+        "events": 2248,
+        "usdc_leg_notional": "5342.739198"
+      }
+    }
+  },
+  "windows_utc": {
+    "all_complete_days": {
+      "days": 32,
+      "from": "2026-10-24",
+      "through": "2026-11-24",
+      "events": 7005,
+      "usdc_leg_notional": "40667.828732",
+      "events_per_day": "218.90625",
+      "notional_per_day": "1270.869647875",
+      "excluded_only": []
+    },
+    "all_complete_days_excluding_two": {
+      "days": 30,
+      "from": "2026-10-24",
+      "through": "2026-11-24",
+      "events": 7005,
+      "usdc_leg_notional": "40667.828732",
+      "events_per_day": "233.5",
+      "notional_per_day": "1355.594291066666666666666667",
+      "excluded_only": [
+        "2026-11-11",
+        "2026-11-12"
+      ]
+    },
+    "first_15_complete_calendar_days": {
+      "days": 15,
+      "from": "2026-10-24",
+      "through": "2026-11-07",
+      "events": 2086,
+      "usdc_leg_notional": "17278.750025",
+      "events_per_day": "139.0666666666666666666666667",
+      "notional_per_day": "1151.916668333333333333333333",
+      "excluded_only": []
+    },
+    "last_15_complete_calendar_days": {
+      "days": 15,
+      "from": "2026-11-10",
+      "through": "2026-11-24",
+      "events": 4470,
+      "usdc_leg_notional": "20220.220810",
+      "events_per_day": "298",
+      "notional_per_day": "1348.014720666666666666666667",
+      "excluded_only": []
+    },
+    "last_15_calendar_days_excluding_two": {
+      "days": 13,
+      "from": "2026-11-10",
+      "through": "2026-11-24",
+      "events": 4470,
+      "usdc_leg_notional": "20220.220810",
+      "events_per_day": "343.8461538461538461538461538",
+      "notional_per_day": "1555.401600769230769230769231",
+      "excluded_only": [
+        "2026-11-11",
+        "2026-11-12"
+      ]
+    },
+    "last_7_complete_calendar_days": {
+      "days": 7,
+      "from": "2026-11-18",
+      "through": "2026-11-24",
+      "events": 1936,
+      "usdc_leg_notional": "10674.403476",
+      "events_per_day": "276.5714285714285714285714286",
+      "notional_per_day": "1524.914782285714285714285714",
+      "excluded_only": []
+    }
+  },
+  "daily_utc": [
+    {
+      "day": "2026-10-23",
+      "complete_calendar_day": false,
+      "events": 44,
+      "unique_transactions": 44,
+      "usdc_leg_notional": "448.154506",
+      "sampled_tvl": {
+        "valid_seconds": 27237,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "24893370.7949606522926592097042701863065612096113163968015814",
+        "samples": 810,
+        "sample_time_weighted_tvl_usdc": "913.9542091625602045988621986",
+        "valid_day_coverage_fraction": "0.3152430555555555555555555556"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-10-24",
+      "complete_calendar_day": true,
+      "events": 102,
+      "unique_transactions": 102,
+      "usdc_leg_notional": "1054.502575",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "78192524.5803049975048563139983777167696109200603001111345364",
+        "samples": 2551,
+        "sample_time_weighted_tvl_usdc": "905.0060715313078414913925231",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.165188398367027382220513180"
+    },
+    {
+      "day": "2026-10-25",
+      "complete_calendar_day": true,
+      "events": 96,
+      "unique_transactions": 96,
+      "usdc_leg_notional": "891.778246",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "77998670.5199920319411326665625095384034886259201088790973319",
+        "samples": 2486,
+        "sample_time_weighted_tvl_usdc": "902.7623902776855548742206778",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "0.9878327404907653688739733372"
+    },
+    {
+      "day": "2026-10-26",
+      "complete_calendar_day": true,
+      "events": 200,
+      "unique_transactions": 200,
+      "usdc_leg_notional": "1788.029624",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "77371099.7418531720694389164087655067568878775537497786550642",
+        "samples": 2536,
+        "sample_time_weighted_tvl_usdc": "895.4988396047820841370244955",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.996685584527530951743742954"
+    },
+    {
+      "day": "2026-10-27",
+      "complete_calendar_day": true,
+      "events": 119,
+      "unique_transactions": 119,
+      "usdc_leg_notional": "1065.302810",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "77572595.9338970555018311438052226052478133279113375044266726",
+        "samples": 2537,
+        "sample_time_weighted_tvl_usdc": "897.8309714571418460860086089",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.186529362281920854890166390"
+    },
+    {
+      "day": "2026-10-28",
+      "complete_calendar_day": true,
+      "events": 123,
+      "unique_transactions": 123,
+      "usdc_leg_notional": "1139.173624",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "78145556.4024817345137145563643378735369949950908586324586190",
+        "samples": 2545,
+        "sample_time_weighted_tvl_usdc": "904.4624583620571124272518098",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.259503491237209320268562811"
+    },
+    {
+      "day": "2026-10-29",
+      "complete_calendar_day": true,
+      "events": 230,
+      "unique_transactions": 230,
+      "usdc_leg_notional": "2319.001359",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "77358068.3583932946492837975606768564887973697507163246769594",
+        "samples": 2528,
+        "sample_time_weighted_tvl_usdc": "895.3480134073297991815254347",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "2.590055848981923268271393178"
+    },
+    {
+      "day": "2026-10-30",
+      "complete_calendar_day": true,
+      "events": 54,
+      "unique_transactions": 54,
+      "usdc_leg_notional": "482.762999",
+      "sampled_tvl": {
+        "valid_seconds": 57788,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "50278715.2207692556612071601912241943190080344794830564887964",
+        "samples": 1729,
+        "sample_time_weighted_tvl_usdc": "870.0545999302494576937627222",
+        "valid_day_coverage_fraction": "0.6688425925925925925925925926"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-10-31",
+      "complete_calendar_day": true,
+      "events": 33,
+      "unique_transactions": 33,
+      "usdc_leg_notional": "262.121055",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75569827.8272186579026281876338633354489862474278273078096187",
+        "samples": 2590,
+        "sample_time_weighted_tvl_usdc": "874.6507850372529849841225421",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "0.2996865257359093119167740947"
+    },
+    {
+      "day": "2026-11-01",
+      "complete_calendar_day": true,
+      "events": 33,
+      "unique_transactions": 33,
+      "usdc_leg_notional": "305.734067",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75832181.8878856342465483202958921181916596468418875395720298",
+        "samples": 2556,
+        "sample_time_weighted_tvl_usdc": "877.6872903690466926683833368",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "0.3483405426452581702697979465"
+    },
+    {
+      "day": "2026-11-02",
+      "complete_calendar_day": true,
+      "events": 139,
+      "unique_transactions": 139,
+      "usdc_leg_notional": "1337.769918",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75980351.3968994593153870402296716843153242447154720102900881",
+        "samples": 2545,
+        "sample_time_weighted_tvl_usdc": "879.4022152418918902243870397",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.521226459080533082752877406"
+    },
+    {
+      "day": "2026-11-03",
+      "complete_calendar_day": true,
+      "events": 187,
+      "unique_transactions": 187,
+      "usdc_leg_notional": "1105.210220",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75910961.1929295893294431990346215973141617387312200203662410",
+        "samples": 2540,
+        "sample_time_weighted_tvl_usdc": "878.5990878811295061278148036",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.257923249915244571675140832"
+    },
+    {
+      "day": "2026-11-04",
+      "complete_calendar_day": true,
+      "events": 184,
+      "unique_transactions": 184,
+      "usdc_leg_notional": "1464.281344",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "76367485.7314936578271812313238247303352239382556614156761049",
+        "samples": 2536,
+        "sample_time_weighted_tvl_usdc": "883.8829367071025211479309181",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "1.656646240343960285259477592"
+    },
+    {
+      "day": "2026-11-05",
+      "complete_calendar_day": true,
+      "events": 242,
+      "unique_transactions": 242,
+      "usdc_leg_notional": "1895.773756",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "76311287.9622307146150712819025209832126492387968444211041414",
+        "samples": 2070,
+        "sample_time_weighted_tvl_usdc": "883.2324995628554932299916887",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "2.146403984158518522568130489"
+    },
+    {
+      "day": "2026-11-06",
+      "complete_calendar_day": true,
+      "events": 267,
+      "unique_transactions": 267,
+      "usdc_leg_notional": "1892.852083",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75325556.2969003193804214207382558580892534904410274815492068",
+        "samples": 671,
+        "sample_time_weighted_tvl_usdc": "871.8235682511611039400627400",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "2.171141217020521949371474633"
+    },
+    {
+      "day": "2026-11-07",
+      "complete_calendar_day": true,
+      "events": 77,
+      "unique_transactions": 77,
+      "usdc_leg_notional": "274.456345",
+      "sampled_tvl": {
+        "valid_seconds": 86400,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "75447995.2375842717660216245863273932253663416794342533388727",
+        "samples": 681,
+        "sample_time_weighted_tvl_usdc": "873.2406856201883306252502846",
+        "valid_day_coverage_fraction": "1"
+      },
+      "turnover_estimate": "0.3142963326371778957368554965"
+    },
+    {
+      "day": "2026-11-08",
+      "complete_calendar_day": true,
+      "events": 153,
+      "unique_transactions": 153,
+      "usdc_leg_notional": "1030.243024",
+      "sampled_tvl": {
+        "valid_seconds": 68958,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "60154434.7301088624667074650366247923609550550362253636516240",
+        "samples": 539,
+        "sample_time_weighted_tvl_usdc": "872.3343880348743070667285164",
+        "valid_day_coverage_fraction": "0.798125"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-09",
+      "complete_calendar_day": true,
+      "events": 296,
+      "unique_transactions": 296,
+      "usdc_leg_notional": "2138.614873",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-10",
+      "complete_calendar_day": true,
+      "events": 111,
+      "unique_transactions": 111,
+      "usdc_leg_notional": "721.511891",
+      "sampled_tvl": {
+        "valid_seconds": 25115,
+        "sampled_out_of_range_seconds": 23634,
+        "tvl_seconds": "20961510.0248203126597069168217503124815438382141452694042381",
+        "samples": 181,
+        "sample_time_weighted_tvl_usdc": "834.6211437316469305079401482",
+        "valid_day_coverage_fraction": "0.2906828703703703703703703704"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-11",
+      "complete_calendar_day": true,
+      "events": 0,
+      "unique_transactions": 0,
+      "usdc_leg_notional": "0",
+      "sampled_tvl": {
+        "valid_seconds": 0,
+        "sampled_out_of_range_seconds": 86400,
+        "tvl_seconds": "0",
+        "samples": 0,
+        "sample_time_weighted_tvl_usdc": null,
+        "valid_day_coverage_fraction": "0"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-12",
+      "complete_calendar_day": true,
+      "events": 0,
+      "unique_transactions": 0,
+      "usdc_leg_notional": "0",
+      "sampled_tvl": {
+        "valid_seconds": 0,
+        "sampled_out_of_range_seconds": 29915,
+        "tvl_seconds": "0",
+        "samples": 0,
+        "sample_time_weighted_tvl_usdc": null,
+        "valid_day_coverage_fraction": "0"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-13",
+      "complete_calendar_day": true,
+      "events": 98,
+      "unique_transactions": 98,
+      "usdc_leg_notional": "742.881421",
+      "sampled_tvl": {
+        "valid_seconds": 31193,
+        "sampled_out_of_range_seconds": 11871,
+        "tvl_seconds": "23480497.1639515724402400297420091069756098313012762440984406",
+        "samples": 252,
+        "sample_time_weighted_tvl_usdc": "752.7489232825176302452482846",
+        "valid_day_coverage_fraction": "0.3610300925925925925925925926"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-14",
+      "complete_calendar_day": true,
+      "events": 477,
+      "unique_transactions": 477,
+      "usdc_leg_notional": "3427.859159",
+      "sampled_tvl": {
+        "valid_seconds": 79795,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "58896901.3638111869241735828064783186379919767558838637397264",
+        "samples": 623,
+        "sample_time_weighted_tvl_usdc": "738.1026551013370126470779223",
+        "valid_day_coverage_fraction": "0.9235532407407407407407407407"
+      },
+      "turnover_estimate": "4.644149611586718587370092413"
+    },
+    {
+      "day": "2026-11-15",
+      "complete_calendar_day": true,
+      "events": 385,
+      "unique_transactions": 384,
+      "usdc_leg_notional": "1513.687963",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-16",
+      "complete_calendar_day": true,
+      "events": 943,
+      "unique_transactions": 943,
+      "usdc_leg_notional": "1919.823641",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-17",
+      "complete_calendar_day": true,
+      "events": 520,
+      "unique_transactions": 518,
+      "usdc_leg_notional": "1220.053259",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-18",
+      "complete_calendar_day": true,
+      "events": 152,
+      "unique_transactions": 152,
+      "usdc_leg_notional": "158.297514",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-19",
+      "complete_calendar_day": true,
+      "events": 9,
+      "unique_transactions": 9,
+      "usdc_leg_notional": "14.548229",
+      "sampled_tvl": null,
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-20",
+      "complete_calendar_day": true,
+      "events": 241,
+      "unique_transactions": 241,
+      "usdc_leg_notional": "1661.784213",
+      "sampled_tvl": {
+        "valid_seconds": 38480,
+        "sampled_out_of_range_seconds": 3627,
+        "tvl_seconds": "24452655.7128769892984241798615672904612837086879546577257737",
+        "samples": 255,
+        "sample_time_weighted_tvl_usdc": "635.4640258024165618093601835",
+        "valid_day_coverage_fraction": "0.4453703703703703703703703704"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-21",
+      "complete_calendar_day": true,
+      "events": 339,
+      "unique_transactions": 338,
+      "usdc_leg_notional": "1764.234544",
+      "sampled_tvl": {
+        "valid_seconds": 72168,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "45886016.3130169095532328541195508564751905732965531658298220",
+        "samples": 545,
+        "sample_time_weighted_tvl_usdc": "635.8221969989040787223264344",
+        "valid_day_coverage_fraction": "0.8352777777777777777777777778"
+      },
+      "turnover_estimate": "2.774729401281095703852330884"
+    },
+    {
+      "day": "2026-11-22",
+      "complete_calendar_day": true,
+      "events": 380,
+      "unique_transactions": 379,
+      "usdc_leg_notional": "1731.744849",
+      "sampled_tvl": {
+        "valid_seconds": 74064,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "48073992.4027210567413876993984945475309273439479916622850740",
+        "samples": 346,
+        "sample_time_weighted_tvl_usdc": "649.0871732923020190833292747",
+        "valid_day_coverage_fraction": "0.8572222222222222222222222222"
+      },
+      "turnover_estimate": "2.667969604477374409243351429"
+    },
+    {
+      "day": "2026-11-23",
+      "complete_calendar_day": true,
+      "events": 462,
+      "unique_transactions": 462,
+      "usdc_leg_notional": "3053.588190",
+      "sampled_tvl": {
+        "valid_seconds": 78849,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "51926688.2646047383624935903648482226300798876964680067475160",
+        "samples": 404,
+        "sample_time_weighted_tvl_usdc": "658.5586153864315129233546445",
+        "valid_day_coverage_fraction": "0.9126041666666666666666666667"
+      },
+      "turnover_estimate": "4.636775100433852775358510178"
+    },
+    {
+      "day": "2026-11-24",
+      "complete_calendar_day": true,
+      "events": 353,
+      "unique_transactions": 352,
+      "usdc_leg_notional": "2290.205937",
+      "sampled_tvl": {
+        "valid_seconds": 59239,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "38394907.9330447560794083967184339187108781532605343056871872",
+        "samples": 361,
+        "sample_time_weighted_tvl_usdc": "648.1356527464129387634564513",
+        "valid_day_coverage_fraction": "0.6856365740740740740740740741"
+      },
+      "turnover_estimate": null
+    },
+    {
+      "day": "2026-11-25",
+      "complete_calendar_day": false,
+      "events": 187,
+      "unique_transactions": 187,
+      "usdc_leg_notional": "1173.866819",
+      "sampled_tvl": {
+        "valid_seconds": 49255,
+        "sampled_out_of_range_seconds": 0,
+        "tvl_seconds": "31400185.9252719574556534381305752790319742855173020134265393",
+        "samples": 331,
+        "sample_time_weighted_tvl_usdc": "637.5025058424922841468569309",
+        "valid_day_coverage_fraction": "0.5700810185185185185185185185"
+      },
+      "turnover_estimate": null
+    }
+  ],
+  "definitions": {
+    "volume": "Absolute USDC leg counted once per Swap event, not the sum of both legs.",
+    "events": "Event count, not necessarily transaction count or independent users; includes any recorded zero-notional maintenance events.",
+    "turnover": "Sample-time-weighted tracked LP principal at pool spot; estimate, not yield or total-pool TVL.",
+    "coverage": "Missing/out-of-range TVL is not zero TVL. Turnover requires at least 80% valid elapsed-day coverage.",
+    "exclusions": "Unadjusted windows are primary. Adjusted windows explicitly omit only UTC 2026-11-11 and 2026-11-12; Nov 19 is not excluded as a whole day."
+  }
+}

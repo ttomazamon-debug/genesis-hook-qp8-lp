@@ -30,3 +30,16 @@ are never a usable historical dependency.
 
 Earlier rewards-off observations remain historical evidence and are not
 silently rewritten as rewards-on tests.
+
+## November LP follow-up (same frozen source release)
+
+- Block 56921934: NFT 3182122 fully exited; block 56964081: NFT 3219424
+  minted in [-201300, -199900).
+- Block 59935841: NFT 3219424 fully exited; block 59951657: NFT 3242179
+  minted in [-202400, -201000).
+- 24 November: four-NFT accounting snapshot at block 61741811. Position and
+  management events are linked in [pilot results](PILOT_RESULTS.md).
+- 27 November: exact QP8 address observed in the official public UniRoute Base
+  allowlist; pinned commit and qualification in [routing status](ROUTING.md).
+- 28 November: publish dated summaries and update the tracked-position reference.
+  No source patch, deployment, fee setting or keeper change is implied.
