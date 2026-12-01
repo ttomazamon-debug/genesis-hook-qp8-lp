@@ -1,6 +1,6 @@
-# Pilot usage and LP accounting
+# Enalel pilot usage and LP accounting
 
-Documentation revision: 28 November 2026. These are project-run, dated evidence
+Documentation revision: 1 December 2026. These are project-run, dated evidence
 summaries, not an independent audit, investment forecast, or live dashboard.
 Cutoffs below are deliberately separate. Raw operational archives and database
 contents are not published; normalized numeric subsets and provenance hashes
@@ -89,7 +89,7 @@ uncollected fees and rewards, less the reviewed management gas, is worth
 **705.984326 USDC**: **79.555125 USDC below HODL (-10.127451%)**.
 
 This is not an identified missing transfer or an isolated loss caused by the
-Genesis hook. It includes the combined effect of inventory changes, range
+Enalel hook (legacy source name GenesisHook QP8). It includes the combined effect of inventory changes, range
 management, execution and income. It is not a counterfactual comparison with
 the same strategy on vanilla v4, nor the complete business profit of the project.
 

@@ -1,12 +1,13 @@
-# Dated deployment state
+# Enalel: dated deployment state
 
-Documentation revision: **28 November 2026**. Frozen source release remains
+Documentation revision: **1 December 2026**. Frozen source release remains
 `qp8-lp-b958a867`; this revision does not deploy or alter contracts.
 
 This page separates evidence dates. It is not a live status endpoint. The newest
 receipt/getter-backed LP lifecycle and accounting snapshot published here is
 Base block **61741811**, **2026-11-24T16:45:37+00:00**. The metrics extraction has a separate
-25 November cutoff; the public routing observation is dated 27 November.
+25 November cutoff; the public routing observation is dated 27 November. Support confirmed routing
+eligibility on 29 November; the public product name became Enalel on 1 December.
 
 | Property | Documented value / scope |
 |---|---|
@@ -21,6 +22,8 @@ Base block **61741811**, **2026-11-24T16:45:37+00:00**. The metrics extraction h
 | Economics activation | Receipt-confirmed at block 53122259; observations and limits retained below |
 | Observed economics allocation | Trader / LP / protocol / router / keeper: 40 / 35 / 20 / 0 / 5 |
 | Separate operator fee | 50 pips = 0.005%; historical local fee-0 experiment did not change production |
+| Public product name | Enalel (formerly GenesisHook QP8 LP) |
+| Support routing confirmation | Approved / eligible, request 261808, 29 November 2026 |
 | Published routing configuration | Exact QP8 address included in the pinned UniRoute Base allowlist |
 | Independent published security audit | None claimed |
 
@@ -47,8 +50,8 @@ documentation does not claim that the helper has received an independent audit.
 
 - [Pilot usage and four-NFT LP accounting](PILOT_RESULTS.md): income, costs and
   portfolio result are different measurements, with distinct cutoffs.
-- [Routing status](ROUTING.md): public allowlist inclusion is confirmed; actual
-  production routing selection and a security endorsement are separate issues.
+- [Routing status](ROUTING.md): public allowlist inclusion and support approval are
+  confirmed; actual route selection and security endorsement are separate issues.
 - [Integrator guide](INTEGRATION.md): exact-input support and bounded evidence.
 - [1 November state](STATUS-2026-11-01.md): preserved as a historical snapshot.
 - [Activation and bounded execution evidence](POST_ACTIVATION_EVIDENCE.md):

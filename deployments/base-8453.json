@@ -90,7 +90,7 @@
     "evidence": "evidence/state-2026-11-01.json",
     "note": "Dated observation; configuration may change. No activation is performed by this repository."
   },
-  "documentation_revision": "2026-11-28",
+  "documentation_revision": "2026-12-01",
   "historical_state_observations": [
     {
       "block": 53111764,
@@ -144,5 +144,15 @@
     "public_configuration_contains_hook": true,
     "production_deployment_confirmed": false
   },
-  "note": "state_observation retains its original 1 November cutoff; tracked_lp_position and routing evidence have separate dates. Frozen source release unchanged."
+  "note": "state_observation retains its original 1 November cutoff; tracked_lp_position and routing evidence have separate dates. Frozen source release unchanged.",
+  "public_product_name": "Enalel",
+  "legacy_product_name": "GenesisHook QP8 LP",
+  "branding_effective_date": "2026-12-01",
+  "routing_support_confirmation": {
+    "request": 261808,
+    "date": "2026-11-29",
+    "approved": true,
+    "eligible_for_routing": true,
+    "evidence": "evidence/routing-support-confirmation-2026-11-29.json"
+  }
 }

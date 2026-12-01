@@ -1,5 +1,14 @@
 # Documentation changes
 
+## 2026-12-01
+
+- Adopt Enalel as the public product name for the same QP8 deployment;
+  preserve all source/build identifiers, evidence and published repository URLs.
+- Record the 29 November Developer Support routing approval (request 261808)
+  as a normalized dated confirmation, without publishing private correspondence.
+- Update current presentation, integration and security documentation; no
+  contract, fee, pool or operational-service change is made by this commit.
+
 ## 2026-11-28
 
 - Update the documented native LP reference to NFT 3242179 at the pinned

@@ -1,4 +1,9 @@
-# GenesisHook QP8 LP
+# Enalel
+
+**Enalel** is the public product name for the existing GenesisHook QP8 LP
+deployment. This is a branding change only: the hook, PoolKey, frozen Solidity
+names, compiler inputs and deployed bytecode retain their original identities.
+See [product naming](docs/BRANDING.md).
 
 Reproducible source release for the deployed WETH/USDC Uniswap v4 hook on Base.
 This repository contains the reviewed on-chain implementation and public build
@@ -42,7 +47,9 @@ The three earlier tracked NFTs (3162691, 3182122, 3219424) have zero liquidity
 at that snapshot. These are dated observations, not live balances. The hook,
 pool ID and frozen deployed sources are unchanged by range management.
 
-The exact QP8 address is included as `GENESIS_HOOK_V5_ON_BASE` in the official
+Uniswap Developer Support confirmed routing eligibility on **29 November 2026**
+under request **261808**. This is routing approval, not a security audit or
+guaranteed route selection. The exact QP8 address is also included as `GENESIS_HOOK_V5_ON_BASE` in the official
 public UniRoute Base allowlist, pinned in [routing evidence](docs/ROUTING.md).
 This is evidence of public configuration inclusion, not a guarantee of route
 selection, confirmation of every production environment, audit or endorsement.
@@ -76,6 +83,7 @@ metadata. See the [verification matrix](docs/VERIFICATION.md) and
 
 ## Documentation
 
+- [Product naming and legacy identities](docs/BRANDING.md)
 - [Dated deployment state](docs/STATUS.md)
 - [Pilot activity, four-NFT lifecycle and LP accounting](docs/PILOT_RESULTS.md)
 - [Routing allowlist status and limits](docs/ROUTING.md)

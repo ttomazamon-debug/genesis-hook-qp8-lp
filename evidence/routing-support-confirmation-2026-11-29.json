@@ -1,0 +1,24 @@
+{
+  "schema": "enalel-routing-support-confirmation-v1",
+  "documentation_date": "2026-12-01",
+  "support_request": 261808,
+  "support_organization": "Uniswap Labs Developer Support",
+  "confirmation_timestamp_utc": "2026-11-29T21:45:14+00:00",
+  "confirmation": "Hook submission approved and eligible for routing.",
+  "hook": "0xd6155ce86ff3a33f52493e08cf77d7bbdf21fffc",
+  "chain_id": 8453,
+  "pool_id": "0xa409963d0e77a8f60d8d83caa7d3cd5b831d6e318ec3880b34ec3fff5a109cfe",
+  "evidence_basis": "Operator-provided support correspondence verified in the connected mailbox; this normalized summary does not publish private message headers or the raw email.",
+  "support_notes": [
+    "Pools using the approved hook are considered by the routing algorithm.",
+    "Support states new pools using the hook are automatically identified within 15 minutes of creation.",
+    "Support requests a new submission with pool details for additional major pairs."
+  ],
+  "limits": [
+    "Eligibility is not guaranteed route selection or order flow.",
+    "Not an independent security audit or endorsement.",
+    "The response does not enumerate every production API environment."
+  ],
+  "public_product_name": "Enalel",
+  "legacy_product_name": "GenesisHook QP8 LP"
+}
