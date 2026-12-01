@@ -43,3 +43,10 @@ silently rewritten as rewards-on tests.
   allowlist; pinned commit and qualification in [routing status](ROUTING.md).
 - 28 November: publish dated summaries and update the tracked-position reference.
   No source patch, deployment, fee setting or keeper change is implied.
+
+## Public name and routing follow-up
+
+- 29 November 2026: Developer Support request 261808 confirms the existing
+  QP8 hook is approved and eligible for routing.
+- 1 December 2026: Enalel becomes the public product name. Hook, pool, source
+  release, technical identifiers and historical evidence remain unchanged.

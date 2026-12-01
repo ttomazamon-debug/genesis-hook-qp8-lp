@@ -1,4 +1,8 @@
-# Architecture and trust boundaries
+# Enalel architecture and trust boundaries
+
+Public product name: Enalel. The component names below are the original
+deployed source identifiers and are intentionally unchanged; see
+[branding continuity](BRANDING.md).
 
 ## Deployed execution
 

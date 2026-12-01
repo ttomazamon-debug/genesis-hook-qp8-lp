@@ -1,6 +1,6 @@
-# Routing evidence and integration status
+# Enalel routing evidence and integration status
 
-Documentation revision: 28 November 2026. Source release: `qp8-lp-b958a867`.
+Documentation revision: 1 December 2026. Source release: `qp8-lp-b958a867`.
 
 ## Public UniRoute allowlist: confirmed
 
@@ -48,9 +48,27 @@ These are bounded historical experiments, not current market share, a claim
 that every swap has the same cost, or a decision to change production fees.
 Quote outputs exclude gas unless a measurement explicitly says otherwise.
 
-## Next integration question
+## Developer Support confirmation: approved
 
-Ask Labs whether the published configuration is active in the relevant app/API
-environment and whether any additional eligibility constraints remain. Include
-the exact hook address, pool ID and pinned source above. No approval response,
-new application, registry issue or integration change is performed by this repo.
+On 29 November 2026, Uniswap Labs Developer Support confirmed under request
+**261808** that the existing QP8 hook submission is approved and eligible for
+routing. Support said pools using the hook are considered by the algorithm,
+new pools are identified within 15 minutes, and additional major pairs require
+a new submission with their pool details.
+
+[Normalized confirmation](../evidence/routing-support-confirmation-2026-11-29.json).
+The original response was checked in the connected mailbox; raw correspondence
+and private headers are not published. This is stronger evidence than the
+public allowlist alone. It is not a security audit, endorsement, guaranteed
+volume or proof of the origin of any particular historical swap.
+
+## Product name update
+
+The public product name is now **Enalel**, formerly GenesisHook QP8 LP.
+The approved hook address, pool ID and deployed code are unchanged. The
+official `GENESIS_HOOK_V5_ON_BASE` constant remains its existing third-party
+identifier. See [branding continuity](BRANDING.md).
+
+Any notification to support or registry submission should identify this as a
+display-name update for the same deployment, not a request for a new hook
+approval. Approval of additional major pairs must not be inferred.

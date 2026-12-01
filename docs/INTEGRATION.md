@@ -1,4 +1,4 @@
-# Integrator guide: QP8 LP
+# Enalel integrator guide: QP8 LP
 
 This is an evidence map for the frozen deployed release, not a new execution
 implementation. See [deployment identities](../deployments/base-8453.json),

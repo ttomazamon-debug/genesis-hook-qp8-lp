@@ -1,4 +1,7 @@
-# Security policy
+# Enalel security policy
+
+Enalel is the public product name for the existing GenesisHook QP8 LP
+deployment. See [naming continuity](docs/BRANDING.md).
 
 This release is a source-verification and engineering-evidence publication.
 It is not a security audit or a guarantee that the deployed system is bug-free.
