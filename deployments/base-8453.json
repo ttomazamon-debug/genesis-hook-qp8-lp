@@ -117,15 +117,15 @@
     "rewards_enabled_event_observed": true
   },
   "tracked_lp_position": {
-    "token_id": 3242179,
-    "tick_lower": -202400,
-    "tick_upper_exclusive": -201000,
+    "token_id": 3285116,
+    "tick_lower": -203600,
+    "tick_upper_exclusive": -202200,
+    "liquidity_raw": "245590417871367",
     "width_ticks": 1400,
-    "liquidity_raw": "230227867343871",
-    "observed_at_block": 61741811,
-    "observed_at_utc": "2026-11-24T16:45:37+00:00",
-    "evidence": "evidence/lp-lifecycle-2026-11-24.json",
-    "note": "Latest published verified LP snapshot, not a live-state guarantee."
+    "observed_at_block": 67694567,
+    "observed_at_utc": "2026-12-08T11:28:09+00:00",
+    "pool_tick": -203450,
+    "evidence": "evidence/position-2026-12-08.json"
   },
   "historical_tracked_lp_positions": [
     {
@@ -136,6 +136,20 @@
         "tick_upper_exclusive": -198500,
         "width_ticks": 1400,
         "liquidity_raw": "268318444327370"
+      }
+    },
+    {
+      "documentation_revision": "2026-12-01",
+      "tracked_lp_position": {
+        "token_id": 3242179,
+        "tick_lower": -202400,
+        "tick_upper_exclusive": -201000,
+        "width_ticks": 1400,
+        "liquidity_raw": "230227867343871",
+        "observed_at_block": 61741811,
+        "observed_at_utc": "2026-11-24T16:45:37+00:00",
+        "evidence": "evidence/lp-lifecycle-2026-11-24.json",
+        "note": "Latest published verified LP snapshot, not a live-state guarantee."
       }
     }
   ],

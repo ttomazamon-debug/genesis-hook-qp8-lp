@@ -1,5 +1,9 @@
 # Documentation changes
 
+## 2026-12-08
+
+- Update the tracked QP8 position from finalized Base getters and publish the independent review scope.
+
 ## 2026-12-01
 
 - Adopt Enalel as the public product name for the same QP8 deployment;

@@ -41,11 +41,7 @@ Subsequent observations confirm the bound controller, rewards enabled and a
 economics. These percentages do not replace the native pool LP fee or the
 separate **50-pips (0.005%)** operator fee.
 
-The latest published receipt/getter-backed tracked position is **NFT 3242179**,
-range **[-202400, -201000)**, at Base block **61741811** on **24 November 2026**.
-The three earlier tracked NFTs (3162691, 3182122, 3219424) have zero liquidity
-at that snapshot. These are dated observations, not live balances. The hook,
-pool ID and frozen deployed sources are unchanged by range management.
+At finalized Base block **67694567** (8 December 2026, 11:28:09 UTC), tracked NFT **3285116** held **245590417871367** raw liquidity in **[-203600, -202200)**. The pool tick was **-203450**, inside the range. Previous NFT **3242179** returned zero liquidity at the same block. See the [dated getter responses](evidence/position-2026-12-08.json) and [independent review scope](docs/REVIEW-SCOPE.md).
 
 Uniswap Developer Support confirmed routing eligibility on **29 November 2026**
 under request **261808**. This is routing approval, not a security audit or

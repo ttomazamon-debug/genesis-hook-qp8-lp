@@ -1,24 +1,18 @@
-# Enalel: dated deployment state
+# Enalel deployment state
 
-Documentation revision: **1 December 2026**. Frozen source release remains
-`qp8-lp-b958a867`; this revision does not deploy or alter contracts.
+At finalized Base block **67694567** (8 December 2026, 11:28:09 UTC), tracked NFT **3285116** held **245590417871367** raw liquidity in **[-203600, -202200)**. The pool tick was **-203450**, inside the range. Previous NFT **3242179** returned zero liquidity at the same block. [Read the evidence](../evidence/position-2026-12-08.json).
 
-This page separates evidence dates. It is not a live status endpoint. The newest
-receipt/getter-backed LP lifecycle and accounting snapshot published here is
-Base block **61741811**, **2026-11-24T16:45:37+00:00**. The metrics extraction has a separate
-25 November cutoff; the public routing observation is dated 27 November. Support confirmed routing
-eligibility on 29 November; the public product name became Enalel on 1 December.
+The November accounting, metrics and routing observations retain their original cutoffs.
 
 | Property | Documented value / scope |
 |---|---|
 | Network | Base Mainnet, chain ID 8453 |
 | Hook | `0xd6155ce86ff3a33f52493e08cf77d7bbdf21fffc` |
 | Pool ID | `0xa409963d0e77a8f60d8d83caa7d3cd5b831d6e318ec3880b34ec3fff5a109cfe` |
-| Latest documented tracked native NFT | **3242179** |
-| Range | **[-202400, -201000)**; width 1400 ticks |
-| NFT liquidity at 24 November snapshot | `230227867343871` |
-| Pool tick at that snapshot | `-202116`; in range at that block only |
-| Earlier tracked NFTs | 3162691, 3182122, 3219424; zero liquidity at that snapshot |
+| Tracked native NFT at block 67694567 | **3285116** |
+| Tick range | **[-203600, -202200)** |
+| Raw NFT liquidity | 245590417871367 |
+| Pool tick | -203450 |
 | Economics activation | Receipt-confirmed at block 53122259; observations and limits retained below |
 | Observed economics allocation | Trader / LP / protocol / router / keeper: 40 / 35 / 20 / 0 / 5 |
 | Separate operator fee | 50 pips = 0.005%; historical local fee-0 experiment did not change production |
@@ -27,7 +21,7 @@ eligibility on 29 November; the public product name became Enalel on 1 December.
 | Published routing configuration | Exact QP8 address included in the pinned UniRoute Base allowlist |
 | Independent published security audit | None claimed |
 
-## Four-NFT position history
+## Four-NFT history through 24 November 2026
 
 See [normalized lifecycle evidence](../evidence/lp-lifecycle-2026-11-24.json)
 and [historical source boundaries](HISTORY.md). All four positions belong to
@@ -38,7 +32,7 @@ the same QP8 pool; changing the tracked NFT did not change its hook or PoolKey.
 | 3162691 | [-199200, -197800) | 52989061 | 53286650 |
 | 3182122 | [-199900, -198500) | 53300954 | 56921934 |
 | 3219424 | [-201300, -199900) | 56964081 | 59935841 |
-| 3242179 | [-202400, -201000) | 59951657 | Not exited through published snapshot |
+| 3242179 | [-202400, -201000) | 59951657 | Open at 24 November snapshot |
 
 Receipts are linked in [pilot results](PILOT_RESULTS.md). Reanchoring and
 rebalancing are management operations, not additional LP earnings. The helper
