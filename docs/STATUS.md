@@ -1,5 +1,15 @@
 # Enalel deployment state
 
+## Operator timelock
+
+On 21 December 2026, [QP8Operator](https://basescan.org/address/0xd24db7d8752a2ce0e63a6c8084a1cc5483b76093#code) was deployed on Base in [block 73447942](https://basescan.org/tx/0x584901a5cf07c08d7e6277db6f47d070f720f685502813ef5097fa676f35d1ca). BaseScan reports an exact source match. The deployed runtime is 1,912 bytes with SHA-256 `641757793167a02a67ac9d708ee91cf0cc06804709996c3d4f1eaf41b760dfeb`.
+
+**Activation pending.** At [block 73449523](https://basescan.org/block/73449523), the hook's `operator()` returned the existing Safe `0xf84d2025ce5fbe87ff78951383befe5693169e23` and `pendingOperator()` returned zero. The Safe can still change operator fees and the minimum LP holding period immediately. The new delay takes effect only after the Safe proposes QP8Operator on the hook and calls `acceptRole()` on QP8Operator. After activation, ordinary operator calls to the hook require a public schedule and 48 hours before execution. Emergency pause and stopping new rewards remain immediate. Vault ownership and separate controller permissions retain their existing rules.
+
+Four tests passed on a local fork at block 73448153 using the deployed address and a simulated role transfer. They covered delayed fee and hold changes, immediate pause with two Safe approvals, and native fee collection and full withdrawal from a mature LP position during pause. These are project-run tests; BaseScan verification confirms source identity only.
+
+## Historical position snapshot
+
 At finalized Base block **67694567** (8 December 2026, 11:28:09 UTC), tracked NFT **3285116** held **245590417871367** raw liquidity in **[-203600, -202200)**. The pool tick was **-203450**, inside the range. Previous NFT **3242179** returned zero liquidity at the same block. [Read the evidence](../evidence/position-2026-12-08.json).
 
 The November accounting, metrics and routing observations retain their original cutoffs.

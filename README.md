@@ -21,6 +21,8 @@ not part of this release.
 | Hook runtime | `24214` bytes; low-14 permission mask `0x3ffc` |
 | Compiler | `0.8.33+commit.64118f21`, viaIR, optimizer 200, Cancun |
 
+**LP governance update (21 December 2026).** The new 48-hour operator contract is deployed and verified. At Base block 73449523 the Safe still held the hook operator role and no successor was pending. [Activation status and LP implications](docs/STATUS.md#operator-timelock).
+
 ## Scope and limitations
 
 The hook supports **exact-input only**. Standard Universal Router 2.0 execution
